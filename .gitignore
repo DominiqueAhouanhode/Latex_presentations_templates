@@ -12,6 +12,8 @@
 #*.RData
 #*.html
 *.png
+*.jpeg
+*.jpg
 *.xdy
 *.idx
 *ind
