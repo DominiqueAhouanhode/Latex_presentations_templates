@@ -40,6 +40,7 @@
 *.map
 #*.csv
 *UtilsBash.sh
+*beamer_template*
 *test.R
 #*.xlsx
 
