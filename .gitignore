@@ -11,7 +11,7 @@
 .RDataTmp
 #*.RData
 #*.html
-#*.png
+*.png
 *.xdy
 *.idx
 *ind
